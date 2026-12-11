@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**akshaya0919/akshaya0919** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="assets/aabjora-logo.png" width="500" alt="AABJORA Logo">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, I'm Akshaya! 👋
+
+### Computer Science Engineering Student
+
+💻 Interested in Java, Python and Full Stack Development.
+
+🌱 Currently learning and building projects.
+
+🚀 Exploring new technologies and improving my skills.
+
+</div>
+
+---
+
+### 🛠️ Languages and Technologies
+- Java
+- Python
+- HTML
+- CSS
+- JavaScript
+- React
+- Spring Boot
+- MySQL
+
+### 📌 Featured Project
+**JobPortal – Online Job and Internship Portal**
+
+A Java Full Stack project that helps students discover job and internship opportunities.
+
