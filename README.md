@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/aabjora-logo.png" width="500" alt="AABJORA Logo">
+<img src="aabjora-logo.png.png" width="500" alt="AABJORA Logo">
 
 # Hi, I'm Akshaya! 👋
 
